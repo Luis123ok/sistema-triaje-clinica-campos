@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/*
+  Sistema de diseño: Triaje Clínica Campos
+
+  Paleta — "clínico, no corporativo genérico":
+  --azul-noche   #1A2332  navegación, texto principal sobre claro
+  --hueso        #FAFAF8  fondo base, cálido no estéril
+  --papel        #F1EEE6  fondo de tarjetas secundarias
+  --linea        #DDD8CC  bordes sutiles
+  --riesgo-alto  #B8412A  rojo terracota clínico (no rojo de alarma de juguete)
+  --riesgo-medio #C2871E  ámbar tierra
+  --riesgo-bajo  #3E7A5C  verde salvia
+  --acento       #2D5C7A  azul petróleo, para acciones primarias
+
+  Tipografía:
+  - Display: "Fraunces" - serif con caracter, institucional sin ser fria
+  - Cuerpo/datos: "Inter" - alta legibilidad para cifras clinicas y formularios
+*/
+
+:root {
+  --azul-noche: #1a2332;
+  --azul-noche-soft: #2a3650;
+  --hueso: #faf9f6;
+  --papel: #f1eee6;
+  --linea: #ddd8cc;
+  --texto: #2b2925;
+  --texto-suave: #6b6760;
+
+  --riesgo-alto: #b8412a;
+  --riesgo-alto-bg: #f7e9e4;
+  --riesgo-medio: #c2871e;
+  --riesgo-medio-bg: #f8efdd;
+  --riesgo-bajo: #3e7a5c;
+  --riesgo-bajo-bg: #e7f0ea;
+
+  --acento: #2d5c7a;
+  --acento-hover: #234a63;
+
+  font-family: "Inter", system-ui, sans-serif;
+  color: var(--texto);
+  background: var(--hueso);
+}
+
+html, body, #root {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--hueso);
+}
+
+.font-display {
+  font-family: "Fraunces", "Georgia", serif;
+}
+
+.bg-papel-textura {
+  background-color: var(--hueso);
+  background-image: radial-gradient(circle at 1px 1px, rgba(26, 35, 50, 0.035) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+::selection {
+  background: var(--acento);
+  color: white;
+}
+
+input:focus, button:focus, select:focus, textarea:focus {
+  outline: 2px solid var(--acento);
+  outline-offset: 1px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

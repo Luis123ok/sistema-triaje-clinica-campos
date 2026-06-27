@@ -1,0 +1,64 @@
+{
+  "XGBoost": {
+    "accuracy_test": 0.671,
+    "accuracy_cv_mean": 0.732,
+    "accuracy_cv_std": 0.03,
+    "sensibilidad_especificidad": {
+      "bajo": {
+        "sensibilidad": 0.643,
+        "especificidad": 0.833,
+        "tp": 18,
+        "tn": 35,
+        "fp": 7,
+        "fn": 10
+      },
+      "medio": {
+        "sensibilidad": 0.593,
+        "especificidad": 0.721,
+        "tp": 16,
+        "tn": 31,
+        "fp": 12,
+        "fn": 11
+      },
+      "alto": {
+        "sensibilidad": 0.867,
+        "especificidad": 0.927,
+        "tp": 13,
+        "tn": 51,
+        "fp": 4,
+        "fn": 2
+      }
+    }
+  },
+  "RandomForest": {
+    "accuracy_test": 0.729,
+    "accuracy_cv_mean": 0.757,
+    "accuracy_cv_std": 0.051,
+    "sensibilidad_especificidad": {
+      "bajo": {
+        "sensibilidad": 0.714,
+        "especificidad": 0.833,
+        "tp": 20,
+        "tn": 35,
+        "fp": 7,
+        "fn": 8
+      },
+      "medio": {
+        "sensibilidad": 0.63,
+        "especificidad": 0.814,
+        "tp": 17,
+        "tn": 35,
+        "fp": 8,
+        "fn": 10
+      },
+      "alto": {
+        "sensibilidad": 0.933,
+        "especificidad": 0.927,
+        "tp": 14,
+        "tn": 51,
+        "fp": 4,
+        "fn": 1
+      }
+    }
+  }
+}
